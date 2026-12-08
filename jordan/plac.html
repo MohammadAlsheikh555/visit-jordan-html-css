@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>معالم الأردن - Jordan Places</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        /* تصميم الهيدر الخرافي */
+        header {
+            padding: 60px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images.jpg');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            border-bottom: 3px solid #d4a017;
+        }
+        .intro-text {
+            max-width: 900px;
+            margin: 20px auto;
+            line-height: 1.8;
+            font-size: 1.2em;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        /* تصميم الجدول */
+        table {
+            width: 90%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background-color: #2d2d2d;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #d4a017;
+            color: black;
+            font-size: 1.2em;
+        }
+        tr:hover {
+            background-color: #3d3d3d; /* حركة عند تمرير الماوس */
+        }
+        nav {
+            background: #333;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: #00e5ff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+  <nav style="background: rgba(151, 148, 148, 0.9); padding: 10px 40px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #d4a017; position: sticky; top: 0; z-index: 1000; direction: rtl; backdrop-filter: blur(5px);">
+    
+    <div class="logo">
+        <a href="Mohammad-jordan.html">
+            <img src="logo.png" alt="Logo" style="height: 60px; filter: drop-shadow(0 0 5px #d4a017);">
+        </a>
+    </div>
+
+    <div class="links" style="display: flex; gap: 15px;">
+        <a href="Mohammad-jordan.html" style="color: #000; text-decoration: none; font-weight: bold; font-size: 0.9em;">الرئيسية (Home)</a>
+        <a href="places.html" style="color: #000; text-decoration: none; font-weight: bold; font-size: 0.9em;">المعالم (Places)</a>
+        <a href="tourist.html" style="color: #000; text-decoration: none; font-weight: bold; font-size: 0.9em;">دليل السائح (Tourist)</a>
+        <a href="info.html" style="color: #000; text-decoration: none; font-weight: bold; font-size: 0.9em;">معلومات (Info)</a>
+        <a href="contact.html" style="color: #000; text-decoration: none; font-weight: bold; font-size: 0.9em;">تواصل معنا (Contact)</a>
+    </div>
+
+</nav>
+    <header>
+        <h1 style="color: #d4a017; font-size: 3em;">اكتشف سحر الأردن</h1>
+        <h2 style="font-weight: 300;">Explore the Magic of Jordan</h2>
+        
+        <div class="intro-text">
+            <p>
+                الأردن ليس مجرد وجهة سياحية، بل هو رحلة عبر الزمن. من رمال وادي رم الوردية، 
+                إلى أعمدة جرش وصخور البتراء المنحوتة. هنا يلتقي التاريخ بالجمال.
+            </p>
+            <p dir="ltr" style="font-style: italic; color: #ccc;">
+                Jordan is a journey through time. From the rose-red sands of Wadi Rum 
+                to the ancient ruins of Jerash and Petra. Where history meets beauty.
+            </p>
+        </div>
+    </header>
+
+    <table>
+        <thead>
+            <tr>
+                <th>المعلم السياحي (Place)</th>
+                <th>الموقع (Location)</th>
+                <th>ساعات الدوام (Hours)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>البتراء (Petra)</td>
+                <td>معان (Ma'an)</td>
+                <td>6:00 AM - 6:00 PM</td>
+            </tr>
+            <tr>
+                <td>المدرج الروماني (Roman Theatre)</td>
+                <td>عمان (Amman)</td>
+                <td>8:00 AM - 7:00 PM</td>
+            </tr>
+            <tr>
+                <td>جرش الأثرية (Jerash)</td>
+                <td>جرش (Jerash)</td>
+                <td>8:00 AM - 5:30 PM</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

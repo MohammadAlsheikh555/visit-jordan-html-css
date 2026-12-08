@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>دليل الأردن الفخم - Jordan Luxury Guide</title>
+    <style>
+        :root {
+            --gold: #d4a017;
+            --dark-bg: #0a0a0a;
+            --card-bg: rgba(30, 30, 30, 0.9);
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            line-height: 1.6;
+        }
+
+        /* نافيجيشن فخم */
+        nav { 
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            text-align: center;
+            position: sticky; top: 0; z-index: 1000;
+            border-bottom: 1px solid var(--gold);
+        }
+        nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--gold); text-shadow: 0 0 10px var(--gold); }
+
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+
+        /* قسم العنوان الرئيسي */
+        .main-header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('1.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 30px;
+            border: 1px solid rgba(212, 160, 23, 0.3);
+            margin-bottom: 50px;
+        }
+        .main-header h1 { 
+            font-size: 3.5em; 
+            background: linear-gradient(to right, #fff, var(--gold));
+            -webkit-background-clip: text;
+            -webkit-fill-color: transparent;
+            margin: 0;
+        }
+
+        /* تصميم البطاقات المزدوجة (عربي/إنجليزي جنب بعض) */
+        .info-card {
+            display: flex;
+            background: var(--card-bg);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 1px solid #333;
+            overflow: hidden;
+            transition: 0.4s;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .info-card:hover {
+            border-color: var(--gold);
+            transform: scale(1.02);
+        }
+
+        .side {
+            padding: 40px;
+            width: 50%;
+            position: relative;
+        }
+
+        /* خط فاصل ذهبي بالنص */
+        .ar-side { 
+            text-align: right; 
+            border-left: 1px solid rgba(212, 160, 23, 0.2);
+        }
+        .en-side { 
+            text-align: left; 
+            direction: ltr; 
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        h2 { color: var(--gold); font-size: 1.8em; margin-top: 0; }
+        .highlight { color: #fff; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+        
+        /* أيقونة خفيفة في الخلفية */
+        sa
+        }
+    </style>
+</head>
+<body>
+
+   <nav style="background: rgba(151, 148, 148, 0.9); padding: 10px 40px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #d4a017; position: sticky; top: 0; z-index: 1000; direction: rtl;">
+    
+    <div class="logo">
+        <a href="Mohammad-jordan.html">
+            <img src="logo.png" alt="Logo" style="height: 60px; filter: drop-shadow(0 0 5px #d4a017);">
+        </a>
+    </div>
+
+    <div class="links" style="display: flex; gap: 25px;">
+        <a href="Mohammad-jordan.html" style="color: white; text-decoration: none; font-weight: bold;">الرئيسية</a>
+        <a href="plac.html" style="color: white; text-decoration: none; font-weight: bold;">المعالم</a>
+        <a href="tourist.html" style="color: white; text-decoration: none; font-weight: bold;">دليل السائح</a>
+        <a href="info.html" style="color: white; text-decoration: none; font-weight: bold;">معلومات</a>
+        <a href="contact.html" style="color: white; text-decoration: none; font-weight: bold;">تواصل معنا</a>
+    </div>
+
+</nav>
+    <div class="container">
+        <div class="main-header">
+            <h1>دليل الضيافة الأردنية</h1>
+            <p style="color: #ccc; font-size: 1.2em;">Jordanian Hospitality Guide</p>
+        </div>
+
+        <div class="info-card">
+            <div class="side ar-side">
+                <h2>سحر "البتراء ليلاً"</h2>
+                <p>تخيل أن تمشي في <span class="highlight">السيق</span> المضاء بآلاف الشموع، حيث يمتزج صمت الصحراء بأنغام الربابة البدوية. هذه ليست مجرد جولة، بل هي رحلة عبر الزمن تعيد إحياء حضارة الأنباط في قلب الصخر الوردي.</p>
+            </div>
+            <div class="side en-side">
+                <h2>"Petra by Night" Magic</h2>
+                <p>Imagine walking through the <span class="highlight">Siq</span> lit by thousands of candles, where desert silence blends with Bedouin melodies. This is not just a tour; it's a journey through time, reviving the Nabataean civilization.</p>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="side ar-side">
+                <h2>مغامرة "كوكب المريخ"</h2>
+                <p>في وادي رم، يمكنك تجربة الحياة في <span class="highlight">المخيمات الفلكية</span>. استمتع بعشاء "الزرب" المطهو تحت الرمال، ثم استلقِ لمراقبة النجوم بوضوح لا تراه إلا في وسط الصحراء الأردنية.</p>
+            </div>
+            <div class="side en-side">
+                <h2>The "Mars" Adventure</h2>
+                <p>In Wadi Rum, experience life in <span class="highlight">Martian Domes</span>. Enjoy a traditional "Zarb" dinner cooked underground, then lie back to watch stars with a clarity only found in the heart of Jordan's desert.</p>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="side ar-side">
+                <h2>أسرار المنسف الكركي</h2>
+                <p>المنسف ليس مجرد طعام، بل هو <span class="highlight">رمز للكرم</span>. يُصنع من "الجميد الكركي" الأصيل والسمن البدي، ويُقدم في سدر كبير ليعبر عن روح الجماعة والترحاب بالضيف.</p>
+            </div>
+            <div class="side en-side">
+                <h2>The Secrets of Mansaf</h2>
+                <p>Mansaf is more than just food; it's a <span class="highlight">symbol of generosity</span>. Made with authentic "Karak Jameed", it is served in large platters to reflect the spirit of community and hospitality.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

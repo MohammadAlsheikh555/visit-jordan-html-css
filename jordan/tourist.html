@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>دليل السائح الشامل - Ultimate Tourist Guide</title>
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #f0f0f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            text-align: center;
+        }
+        nav { background: #1a1a1a; padding: 15px; margin-bottom: 20px; border-bottom: 2px solid #d4a017; }
+        nav a { color: #00e5ff; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 1.1em; }
+        
+        .hero {
+            padding: 80px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('1.jpg'); /* استخدمنا صورة البتراء الرئيسية */
+            background-size: cover;
+            background-position: center;
+            border-bottom: 4px solid #d4a017;
+            margin-bottom: 40px;
+        }
+        .hero h1 { font-size: 3.5em; color: #d4a017; margin-bottom: 10px; }
+        .hero p { font-size: 1.3em; color: white; max-width: 700px; margin: 0 auto; line-height: 1.6; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* تصميم البطاقات الخرافي */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        .card {
+            background: #1e1e1e;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            border: 1px solid #333;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 160, 23, 0.4); /* ظل ذهبي عند التأشير */
+        }
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #d4a017;
+        }
+        .card-body { padding: 25px; }
+        
+        /* العربي */
+        .ar-side { text-align: right; margin-bottom: 20px; border-bottom: 1px solid #444; padding-bottom: 15px; }
+        /* الإنجليزي */
+        .en-side { text-align: left; direction: ltr; color: #ccc; }
+
+        h2 { color: #d4a017; margin-top: 0; }
+        p { line-height: 1.8; font-size: 1.1em; }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #d4a017;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+  <nav style="background: rgba(151, 148, 148, 0.9); padding: 10px 40px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #d4a017; position: sticky; top: 0; z-index: 1000; direction: rtl;">
+    
+    <div class="logo">
+        <a href="Mohammad-jordan.html">
+            <img src="logo.png" alt="Logo" style="height: 60px; filter: drop-shadow(0 0 5px #d4a017);">
+        </a>
+    </div>
+
+    <div class="links" style="display: flex; gap: 25px;">
+        <a href="Mohammad-jordan.html" style="color: white; text-decoration: none; font-weight: bold;">الرئيسية</a>
+        <a href="plac.html" style="color: white; text-decoration: none; font-weight: bold;">المعالم</a>
+        <a href="tourist.html" style="color: white; text-decoration: none; font-weight: bold;">دليل السائح</a>
+        <a href="info.html" style="color: white; text-decoration: none; font-weight: bold;">معلومات</a>
+        <a href="contact.html" style="color: white; text-decoration: none; font-weight: bold;">تواصل معنا</a>
+    </div>
+
+</nav>
+    <div class="hero">
+        <h1>اكتشف الأردن</h1>
+        <p>مرحباً بكم في الأردن، حيث التاريخ العريق يلتقي بالجمال الطبيعي الخلاب. دليلكم الشامل لتجربة سفر لا تُنسى.</p>
+        <p dir="ltr" style="font-style: italic; color: #ccc;">Welcome to Jordan, where ancient history meets stunning natural beauty. Your ultimate guide for an unforgettable travel experience.</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="card-grid">
+            
+            <div class="card">
+                <img src="petra_card.jpg" alt="Petra" class="card-img">
+                <div class="card-body">
+                    <div class="ar-side">
+                        <h2>البتراء: المدينة الوردية</h2>
+                        <p>عجيبة من عجائب الدنيا السبع، منحوتة في الصخر من قبل الأنباط قبل أكثر من 2000 عام. امشِ عبر السيق واستمتع بمشاهدة الخزنة الساحرة.</p>
+                    </div>
+                    <div class="en-side">
+                        <h2>Petra: The Rose City</h2>
+                        <p>One of the Seven Wonders of the World, carved into rock by the Nabataeans over 2,000 years ago. Walk through the Siq to witness the magical Treasury.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="rum_card.jpg" alt="Wadi Rum" class="card-img">
+                <div class="card-body">
+                    <div class="ar-side">
+                        <h2>وادي رم: وادي القمر</h2>
+                        <p>بحر من الرمال الوردية والتكوينات الصخرية الفريدة. استمتع بمغامرات الجيب، التخييم تحت النجوم، وتجربة الحياة البدوية الأصلية.</p>
+                    </div>
+                    <div class="en-side">
+                        <h2>Wadi Rum: The Valley of the Moon</h2>
+                        <p>A vast landscape of rose-colored sand and unique rock formations. Enjoy jeep adventures, camping under the stars, and an authentic Bedouin experience.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="deadsea_card.jpg" alt="Dead Sea" class="card-img">
+                <div class="card-body">
+                    <div class="ar-side">
+                        <h2>البحر الميت: أخفض نقطة</h2>
+                        <p>أكبر سبا طبيعي في العالم وأخفض نقطة على سطح الأرض. استمتع بتجربة الطفو الفريدة والطين الغني بالمعادن والمفيد للبشرة.</p>
+                    </div>
+                    <div class="en-side">
+                        <h2>Dead Sea: The Lowest Point</h2>
+                        <p>The world's largest natural spa and the lowest point on Earth. Enjoy the unique floating experience and mineral-rich mud for healthy skin.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="jerash_card.jpg" alt="Jerash" class="card-img">
+                <div class="card-body">
+                    <div class="ar-side">
+                        <h2>جرش: بومبي الشرق</h2>
+                        <p>إحدى أفضل المدن الرومانية المحفوظة في العالم. امشِ في شارع الأعمدة، وشاهد المدرجات الضخمة والمعابد التاريخية.</p>
+                    </div>
+                    <div class="en-side">
+                        <h2>Jerash: Pompeii of the East</h2>
+                        <p>One of the best-preserved Roman cities in the world. Walk through the colonnaded streets, and see the massive theaters and historic temples.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div> </div> </body>
+</html>
